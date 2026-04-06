@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Assets/Style/Style.css">
+    <title>My Library</title>
+</head>
+<body>
+    <div class="wholeWebsite">
+        <h1 class="mainTitle">My library</h1>
+        <p class="Describtion">where you can find whatever you want to Read</p>
+        <div class="DecorationDiv">
+                    <select name="Categories" id="categoryselect" class="categoryselect">
+                        <option value="All">"All"</option>                    
+                        <option value="Drama">Drama</option>
+                        <option value="Political">Political</option>
+                        <option value="Crime">Crime</option>
+                        <option value="Psycology">Psycology</option>
+                        <option value="Story">Story</option>
+                        <option value="Novel">Novel</option>
+                    </select>
+        <form class="form SearchForm">
+            <input type="text" placeholder="Search for book" class="StyleInput searchInput">
+            <input type="submit" class="BTN" value="Search">
+        </form>
+        </div>
+        <form class="AddForm , form">
+            <input type="text" placeholder="Add Book Title" class="StyleInput" id="title">
+            <input type="text" placeholder="Add Book Author" class="StyleInput" id="author">
+            <select name="cat" id="category" class="cat">                    
+                        <option value="Drama">Drama</option>
+                        <option value="Psycology">Psycology</option>
+                        <option value="Political">Political</option>
+                        <option value="Crime">Crime</option>
+                        <option value="Story">Story</option>
+                        <option value="Novel">Novel</option>
+            </select>
+            <input type="text" placeholder="Add Location" class="StyleInput" id="location">
+            <label for="availability">availability</label>
+            <input type="checkbox" class="StyleInput" id="availability">
+            <button class="BTN">Add</button>
+        </form>
+        <div class="container"></div>
+        
+    </div>
+    <script type="module" src="./Assets/Script/main.js"></script>
+</body>
+</html>
+
